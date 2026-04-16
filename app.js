@@ -72,9 +72,6 @@ const sessionOptions ={
     },
 };
 
-// app.get("/", (req,res) => {
-//     res.send("Hare krishna");
-// });
 
 app.use(session(sessionOptions));
 app.use(flash());
@@ -92,15 +89,6 @@ app.use((req, res, next) => { //middleware to flash success msg on adding listin
     next();
 });
 
-// app.get("/demouser", async (req,res) => {
-//     let fakeUser = new User({ //making user credentials
-//         email: "hk@gmail.com",
-//         username: "hk_delta2.O",
-//     });
-//     //registering the user
-//     let registeredUser = await User.register(fakeUser, "helloworld"); //User.register(username, "password")
-//     res.send(registeredUser);
-// });
 
 //Adding Routers
 app.use("/listings", listingRouter);  //expressRouter req listings
@@ -120,8 +108,3 @@ app.use((err, req, res, next) => {
 app.listen(8080, () => {
     console.log("server is listening to port 8080");
 }); // port chosen
-
-
-
-
-//multer, .env, cloudinary , geocoding, geojson
