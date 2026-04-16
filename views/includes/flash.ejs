@@ -1,0 +1,16 @@
+<!-- Printing msg on new listing added using bootstrap alert -->
+<!-- success mtlb haa add hua only once applicable on each listing added -->
+<!-- success length mtlb msg- aur msg to set kia hua hai ki bs ek barr popup phir gayab -->
+<% if(success && success.length) { %>
+<div class="alert alert-success alert alert-warning alert-dismissible fade show col-6 offset-3" role="alert">
+  <%= success %>
+  <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
+</div>
+<% } %>
+
+<% if(error && error.length) { %>
+<div class="alert alert-danger alert alert-warning alert-dismissible fade show col-6 offset-3" role="alert">
+  <%= error %>
+  <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
+</div>
+<% } %>
