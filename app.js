@@ -50,7 +50,7 @@ app.use(express.static(path.join(__dirname, "/public"))); //css style ko include
 const store = MongoStore.create({
     mongoUrl: dbUrl,
     crypto: {
-        secret: "mysupersecretcode",
+        secret: process.env.SECRET,
     },
     touchAfter: 24*3600, //sec in a day
 });
@@ -62,7 +62,7 @@ store.on("error", () => {
 //Local sesion store
 const sessionOptions ={
     store,
-    secret: "mysupersecretcode",
+    secret: process.env.SECRET,
     resave: false,
     saveUninitialized: true,
     cookie: {
