@@ -23,7 +23,6 @@ const listingRouter = require("./routes/listing.js"); //listing ka address -----
 const reviewRouter = require("./routes/review.js");
 const userRouter = require("./routes/user.js");
 
-// const MONGO_URL = "mongodb://127.0.0.1:27017/Greh"; // db name is greh and making it url available 
 //Atlas pr deploy
 const dbUrl = process.env.ATLAS_DBURL; //ATLAS DATABASE OVER INTERNET CLOUD
 
